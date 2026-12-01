@@ -4,8 +4,8 @@
 import Link from 'next/link';
 import { Cloaked } from '@/components/Cloaked';
 import { CodeBlock } from '@/components/CodeBlock';
-import { Client } from './client';
 import { Footer } from '@/components/Footer';
+import { Client } from './client';
 
 export default function Home() {
     return (
