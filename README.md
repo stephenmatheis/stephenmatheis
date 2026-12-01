@@ -1,3 +1,5 @@
+<samp>\[Stephen Matheis\](https://stephenmatheis.com)</samp>
+
 ```tsx
 import Link from 'next/link';
 import { Cloaked } from '@/components/Cloaked';
